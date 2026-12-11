@@ -1,71 +1,281 @@
+
 <!DOCTYPE html>
 <html lang="bn">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="AL AMIN Official Personal Brand">
-<title>AL AMIN | Official Website</title>
+<meta name="theme-color" content="#172a3a">
+<meta name="description" content="AL AMIN — নিজেকে গড়ি, অন্যকে অনুপ্রাণিত করি। ইসলামিক শিক্ষা, অনুপ্রেরণা, পরিবার, সমাজ সচেতনতা ও জ্ঞানচর্চা।">
+<title>AL AMIN | নিজেকে গড়ি, অন্যকে অনুপ্রাণিত করি</title>
+
 <style>
-*{box-sizing:border-box}
-body{margin:0;font-family:Arial,sans-serif;background:#f7f5ef;color:#192b38;line-height:1.7}
-header{padding:22px 8%;display:flex;justify-content:space-between;align-items:center;background:#fff}
-.logo{font-size:25px;font-weight:bold;letter-spacing:3px}
-.logo span{color:#b58b4b}
-nav a{margin-left:20px;text-decoration:none;color:#243746}
-.hero{text-align:center;padding:110px 20px;background:#192f40;color:white}
-.hero h1{font-size:clamp(45px,8vw,85px);margin:0}
-.hero h1 span{color:#d4ad70}
-.hero p{font-size:20px;color:#e0e4e5}
-.btn{display:inline-block;margin-top:20px;padding:12px 25px;background:#b58b4b;color:white;text-decoration:none;border-radius:5px}
-section{padding:65px 8%;text-align:center}
-h2{font-size:32px}
-.about{background:white}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px;margin-top:30px}
-.card{padding:25px;background:white;border:1px solid #e5dfd3;border-radius:8px}
-.card h3{color:#a47c40}
-.quote{background:#192f40;color:white;padding:65px 20px;text-align:center;font-size:25px}
-footer{text-align:center;padding:25px;background:#111f2a;color:white}
-@media(max-width:600px){header{padding:18px 5%}nav a{margin-left:8px;font-size:12px}.hero{padding:75px 15px}section{padding:45px 6%}}
+:root{
+  --cream:#f7f5ef;
+  --white:#fffefa;
+  --navy:#172a3a;
+  --navy2:#243d50;
+  --gold:#b58b4b;
+  --text:#263440;
+  --muted:#727b80;
+  --line:#e8e2d7;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  background:var(--cream);
+  color:var(--text);
+  font-family:Arial,"Noto Sans Bengali",sans-serif;
+  line-height:1.75;
+}
+a{text-decoration:none;color:inherit}
+.container{width:min(1120px,90%);margin:auto}
+header{
+  position:sticky;top:0;z-index:10;
+  background:rgba(247,245,239,.96);
+  border-bottom:1px solid var(--line);
+  backdrop-filter:blur(12px);
+}
+.nav{
+  min-height:76px;display:flex;
+  align-items:center;justify-content:space-between;gap:20px;
+}
+.logo{font-size:25px;font-weight:800;letter-spacing:3px;color:var(--navy)}
+.logo span{color:var(--gold)}
+nav{display:flex;gap:25px;align-items:center}
+nav a{font-size:14px;font-weight:600;color:var(--navy)}
+nav a:hover{color:var(--gold)}
+.lang{
+  border:1px solid var(--gold);background:transparent;
+  color:var(--navy);padding:8px 15px;border-radius:30px;
+  cursor:pointer;font-weight:bold;
+}
+.hero{padding:85px 0 90px}
+.hero-grid{
+  display:grid;grid-template-columns:1.05fr .95fr;
+  align-items:center;gap:55px;
+}
+.eyebrow{
+  color:var(--gold);font-size:13px;font-weight:800;
+  letter-spacing:3px;text-transform:uppercase;
+}
+h1{
+  color:var(--navy);font-size:clamp(48px,7vw,82px);
+  line-height:1.12;letter-spacing:2px;margin:15px 0;
+}
+h1 span{color:var(--gold)}
+.hero-text{font-size:19px;color:#5f696e;max-width:520px}
+.tagline{font-size:22px;font-weight:700;color:var(--navy);margin:18px 0}
+.actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:28px}
+.btn{
+  display:inline-block;padding:12px 23px;border-radius:5px;
+  font-weight:700;transition:.2s;
+}
+.btn-primary{background:var(--navy);color:white}
+.btn-primary:hover{background:var(--gold)}
+.btn-outline{border:1px solid var(--navy);color:var(--navy)}
+.hero-card{
+  background:var(--navy);color:white;padding:42px;
+  border-radius:8px;position:relative;overflow:hidden;
+  box-shadow:0 22px 50px #172a3a20;
+}
+.hero-card:after{
+  content:"";position:absolute;width:210px;height:210px;
+  border:1px solid #b58b4b55;border-radius:50%;
+  right:-80px;top:-80px;
+}
+.card-mark{color:var(--gold);font-size:13px;letter-spacing:3px}
+.hero-card h2{font-size:30px;line-height:1.45;margin:22px 0}
+.hero-card p{color:#d5dce0}
+.card-line{width:55px;height:3px;background:var(--gold);margin:24px 0}
+section{padding:75px 0}
+.section-head{text-align:center;margin-bottom:42px}
+.section-head small{color:var(--gold);font-weight:800;letter-spacing:2px}
+.section-head h2{font-size:34px;color:var(--navy);margin:7px 0}
+.section-head p{color:var(--muted)}
+.about{
+  background:var(--white);border-top:1px solid var(--line);
+  border-bottom:1px solid var(--line);
+}
+.about-content{max-width:780px;margin:auto;text-align:center}
+.about-content p{font-size:17px;color:#626d72}
+.category-grid{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:18px;
+}
+.category{
+  background:var(--white);padding:28px 22px;
+  border:1px solid var(--line);border-radius:7px;
+  transition:.25s;min-height:215px;
+}
+.category:hover{
+  transform:translateY(-6px);border-color:var(--gold);
+  box-shadow:0 14px 30px #172a3a0c;
+}
+.category .number{color:var(--gold);font-weight:800;font-size:13px}
+.category h3{color:var(--navy);font-size:20px;margin:13px 0 8px}
+.category p{color:var(--muted);font-size:14px}
+.quote-band{background:var(--navy);color:white;text-align:center}
+.quote-band .quote{
+  max-width:800px;margin:auto;font-size:clamp(23px,4vw,35px);
+  font-weight:700;line-height:1.6;
+}
+.quote-band .gold{color:#d7b77f}
+.quote-band p{color:#c4cdd2;margin-top:18px}
+.contact-box{
+  max-width:720px;margin:auto;text-align:center;
+  background:var(--white);border:1px solid var(--line);
+  padding:40px;border-radius:8px;
+}
+.contact-box p{color:var(--muted);margin:10px 0 22px}
+footer{background:#10202d;color:#d2d9dc;padding:28px 0;text-align:center}
+footer strong{color:#d7b77f;letter-spacing:2px}
+footer p{font-size:13px;margin-top:5px;color:#aab5bb}
+[lang="en"]{font-family:Arial,sans-serif}
+@media(max-width:800px){
+  .hero-grid{grid-template-columns:1fr;gap:30px}
+  .hero{padding:55px 0}
+  .category-grid{grid-template-columns:repeat(2,1fr)}
+  nav{gap:12px}
+  nav a{font-size:12px}
+  .nav{min-height:68px}
+}
+@media(max-width:480px){
+  .container{width:91%}
+  .nav{flex-wrap:wrap;padding:12px 0}
+  nav{order:3;width:100%;justify-content:space-between}
+  .logo{font-size:21px}
+  .hero-card{padding:28px}
+  .category-grid{gap:12px}
+  .category{padding:20px 15px;min-height:205px}
+  .section-head h2{font-size:28px}
+  section{padding:55px 0}
+  .contact-box{padding:27px 18px}
+}
 </style>
 </head>
+
 <body>
 <header>
-<div class="logo">AL <span>AMIN</span></div>
-<nav>
-<a href="#about">পরিচিতি</a>
-<a href="#focus">বিষয়সমূহ</a>
-<a href="#contact">যোগাযোগ</a>
-</nav>
+  <div class="container nav">
+    <a class="logo" href="#home">AL <span>AMIN</span></a>
+    <nav>
+      <a href="#home" data-bn="হোম" data-en="Home">হোম</a>
+      <a href="#about" data-bn="পরিচিতি" data-en="About">পরিচিতি</a>
+      <a href="#topics" data-bn="বিষয়সমূহ" data-en="Topics">বিষয়সমূহ</a>
+      <a href="#contact" data-bn="যোগাযোগ" data-en="Contact">যোগাযোগ</a>
+    </nav>
+    <button class="lang" id="langBtn" type="button">English</button>
+  </div>
 </header>
-<div class="hero">
-<h1>AL <span>AMIN</span></h1>
-<p>নিজেকে গড়ি, অন্যকে অনুপ্রাণিত করি।</p>
-<p>Build Yourself. Inspire Others.</p>
-<a class="btn" href="#about">আমার সম্পর্কে জানুন</a>
-</div>
+
+<main>
+<section class="hero" id="home">
+  <div class="container hero-grid">
+    <div>
+      <div class="eyebrow" data-bn="স্বাগতম AL AMIN-এ" data-en="WELCOME TO AL AMIN">স্বাগতম AL AMIN-এ</div>
+      <h1>AL <span>AMIN</span></h1>
+      <p class="tagline" data-bn="নিজেকে গড়ি, অন্যকে অনুপ্রাণিত করি।" data-en="Build yourself, inspire others.">নিজেকে গড়ি, অন্যকে অনুপ্রাণিত করি।</p>
+      <p class="hero-text" data-bn="জ্ঞান, মূল্যবোধ ও ইতিবাচক চিন্তার মাধ্যমে সুন্দর জীবন ও সুন্দর সমাজ গড়ার একটি ছোট্ট প্রয়াস।" data-en="A humble effort to build a better life and society through knowledge, values and positive thinking.">জ্ঞান, মূল্যবোধ ও ইতিবাচক চিন্তার মাধ্যমে সুন্দর জীবন ও সুন্দর সমাজ গড়ার একটি ছোট্ট প্রয়াস।</p>
+      <div class="actions">
+        <a class="btn btn-primary" href="#topics" data-bn="অনুপ্রেরণা খুঁজুন" data-en="Explore Inspiration">অনুপ্রেরণা খুঁজুন</a>
+        <a class="btn btn-outline" href="#about" data-bn="আরও জানুন" data-en="Learn More">আরও জানুন</a>
+      </div>
+    </div>
+    <div class="hero-card">
+      <div class="card-mark">A THOUGHT. A PURPOSE. A JOURNEY.</div>
+      <h2 data-bn="পরিবর্তন শুরু হোক নিজের ভেতর থেকে।" data-en="Let change begin within yourself.">পরিবর্তন শুরু হোক নিজের ভেতর থেকে।</h2>
+      <div class="card-line"></div>
+      <p data-bn="প্রতিদিন একটু শেখা, একটু ভালো হওয়া এবং অন্যের জীবনে ইতিবাচক প্রভাব রাখা—এটাই আমাদের পথচলা।" data-en="Learn a little, grow a little, and make a positive difference in someone's life every day.">প্রতিদিন একটু শেখা, একটু ভালো হওয়া এবং অন্যের জীবনে ইতিবাচক প্রভাব রাখা—এটাই আমাদের পথচলা।</p>
+    </div>
+  </div>
+</section>
+
 <section class="about" id="about">
-<h2>আমার সম্পর্কে</h2>
-<p>AL AMIN একটি ব্যক্তিগত ব্র্যান্ড। এখানে ইসলামিক ভাবনা, অনুপ্রেরণা, পরিবার, সামাজিক সচেতনতা এবং শিক্ষামূলক বিষয় সমান গুরুত্ব পাবে।</p>
-<p>আমাদের লক্ষ্য জ্ঞান, মূল্যবোধ ও ইতিবাচক চিন্তার মাধ্যমে সুন্দর সমাজ গঠনে অবদান রাখা।</p>
+  <div class="container about-content">
+    <div class="section-head">
+      <small>ABOUT US</small>
+      <h2 data-bn="আমাদের লক্ষ্য" data-en="Our Purpose">আমাদের লক্ষ্য</h2>
+    </div>
+    <p data-bn="AL AMIN একটি ইতিবাচক চিন্তা ও জ্ঞানচর্চার প্ল্যাটফর্ম। এখানে ইসলামিক মূল্যবোধ, জীবনমুখী অনুপ্রেরণা, পরিবার, সমাজ সচেতনতা এবং শিক্ষাকে সমান গুরুত্ব দেওয়া হয়। আমাদের বিশ্বাস—একজন সচেতন ও সুন্দর মানুষই পারে একটি সুন্দর সমাজ গড়তে।" data-en="AL AMIN is a platform for positive thinking and learning. We give equal importance to Islamic values, life inspiration, family, social awareness and education. We believe that thoughtful individuals can build a better society.">AL AMIN একটি ইতিবাচক চিন্তা ও জ্ঞানচর্চার প্ল্যাটফর্ম। এখানে ইসলামিক মূল্যবোধ, জীবনমুখী অনুপ্রেরণা, পরিবার, সমাজ সচেতনতা এবং শিক্ষাকে সমান গুরুত্ব দেওয়া হয়। আমাদের বিশ্বাস—একজন সচেতন ও সুন্দর মানুষই পারে একটি সুন্দর সমাজ গড়তে।</p>
+  </div>
 </section>
-<section id="focus">
-<h2>আমাদের বিষয়সমূহ</h2>
-<div class="cards">
-<div class="card"><h3>ইসলামিক ভাবনা</h3><p>ইসলামিক শিক্ষা, নৈতিকতা ও আত্মশুদ্ধি।</p></div>
-<div class="card"><h3>অনুপ্রেরণা</h3><p>জীবন, স্বপ্ন, ধৈর্য ও সফলতার গল্প।</p></div>
-<div class="card"><h3>পরিবার ও সমাজ</h3><p>সম্পর্ক, মানবিকতা ও সামাজিক সচেতনতা।</p></div>
-<div class="card"><h3>শিক্ষা ও জ্ঞান</h3><p>নতুন শিক্ষা, তথ্য ও দক্ষতা উন্নয়ন।</p></div>
-</div>
+
+<section id="topics">
+  <div class="container">
+    <div class="section-head">
+      <small>EXPLORE & GROW</small>
+      <h2 data-bn="আমাদের বিষয়সমূহ" data-en="What We Share">আমাদের বিষয়সমূহ</h2>
+      <p data-bn="জীবনের প্রতিটি গুরুত্বপূর্ণ দিক নিয়ে ইতিবাচক পথচলা।" data-en="A positive journey through every important aspect of life.">জীবনের প্রতিটি গুরুত্বপূর্ণ দিক নিয়ে ইতিবাচক পথচলা।</p>
+    </div>
+    <div class="category-grid">
+      <article class="category">
+        <div class="number">01 / VALUES</div>
+        <h3 data-bn="ইসলামিক" data-en="Islamic">ইসলামিক</h3>
+        <p data-bn="কুরআন-সুন্নাহর আলোকে মূল্যবোধ, শিক্ষা ও আত্মশুদ্ধি।" data-en="Values, learning and self-purification inspired by Islamic teachings.">কুরআন-সুন্নাহর আলোকে মূল্যবোধ, শিক্ষা ও আত্মশুদ্ধি।</p>
+      </article>
+      <article class="category">
+        <div class="number">02 / MINDSET</div>
+        <h3 data-bn="অনুপ্রেরণা" data-en="Motivation">অনুপ্রেরণা</h3>
+        <p data-bn="স্বপ্ন, অধ্যবসায়, আত্মবিশ্বাস ও নিজেকে গড়ে তোলার গল্প।" data-en="Stories of dreams, perseverance, confidence and personal growth.">স্বপ্ন, অধ্যবসায়, আত্মবিশ্বাস ও নিজেকে গড়ে তোলার গল্প।</p>
+      </article>
+      <article class="category">
+        <div class="number">03 / RELATIONSHIPS</div>
+        <h3 data-bn="পরিবার ও জীবন" data-en="Family & Life">পরিবার ও জীবন</h3>
+        <p data-bn="সম্পর্ক, ভালোবাসা, দায়িত্ব ও জীবনের বাস্তব অনুভূতি।" data-en="Relationships, love, responsibility and real-life emotions.">সম্পর্ক, ভালোবাসা, দায়িত্ব ও জীবনের বাস্তব অনুভূতি।</p>
+      </article>
+      <article class="category">
+        <div class="number">04 / KNOWLEDGE</div>
+        <h3 data-bn="সমাজ ও শিক্ষা" data-en="Society & Education">সমাজ ও শিক্ষা</h3>
+        <p data-bn="সচেতনতা, প্রয়োজনীয় তথ্য, শিক্ষা ও জ্ঞানচর্চা।" data-en="Awareness, useful information, education and learning.">সচেতনতা, প্রয়োজনীয় তথ্য, শিক্ষা ও জ্ঞানচর্চা।</p>
+      </article>
+    </div>
+  </div>
 </section>
-<div class="quote">
-“নিজেকে গড়ি, অন্যকে অনুপ্রাণিত করি।”
-</div>
+
+<section class="quote-band">
+  <div class="container">
+    <div class="quote" data-bn="“নিজেকে বদলাও, তোমার চারপাশের পৃথিবীও বদলাতে শুরু করবে।”" data-en="“Change yourself, and the world around you will begin to change.”">“নিজেকে বদলাও, তোমার চারপাশের পৃথিবীও বদলাতে শুরু করবে।”</div>
+    <p>— AL AMIN</p>
+  </div>
+</section>
+
 <section id="contact">
-<h2>যোগাযোগ</h2>
-<p>AL AMIN-এর সঙ্গে যুক্ত থাকুন।</p>
+  <div class="container">
+    <div class="contact-box">
+      <div class="section-head">
+        <small>STAY CONNECTED</small>
+        <h2 data-bn="যোগাযোগ ও সংযুক্তি" data-en="Connect With Us">যোগাযোগ ও সংযুক্তি</h2>
+      </div>
+      <p data-bn="শিখুন, ভাবুন, ভালো কিছু ছড়িয়ে দিন। AL AMIN-এর সঙ্গে ইতিবাচক যাত্রায় যুক্ত থাকুন।" data-en="Learn, reflect and spread goodness. Stay connected with the positive journey of AL AMIN.">শিখুন, ভাবুন, ভালো কিছু ছড়িয়ে দিন। AL AMIN-এর সঙ্গে ইতিবাচক যাত্রায় যুক্ত থাকুন।</p>
+      <a class="btn btn-primary" href="mailto:hello@alamin.com" data-bn="ইমেইল করুন" data-en="Send an Email">ইমেইল করুন</a>
+    </div>
+  </div>
 </section>
+</main>
+
 <footer>
-© 2026 AL AMIN | All Rights Reserved.
+  <div class="container">
+    <strong>AL AMIN</strong>
+    <p data-bn="নিজেকে গড়ি, অন্যকে অনুপ্রাণিত করি।" data-en="Build yourself, inspire others.">নিজেকে গড়ি, অন্যকে অনুপ্রাণিত করি।</p>
+    <p>© <span id="year"></span> AL AMIN. All rights reserved.</p>
+  </div>
 </footer>
+
+<script>
+let currentLang="bn";
+const langBtn=document.getElementById("langBtn");
+
+function setLanguage(lang){
+  currentLang=lang;
+  document.documentElement.lang=lang;
+  document.querySelectorAll("[data-bn][data-en]").forEach(el=>{
+    el.textContent=el.dataset[lang];
+  });
+  langBtn.textContent=lang==="bn"?"English":"বাংলা";
+}
+langBtn.addEventListener("click",()=>{
+  setLanguage(currentLang==="bn"?"en":"bn");
+});
+document.getElementById("year").textContent=new Date().getFullYear();
+</script>
 </body>
 </html>
